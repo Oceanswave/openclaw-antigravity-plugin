@@ -1,0 +1,9 @@
+{
+  "id": "antigravity-plugin",
+  "providers": ["google-antigravity"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

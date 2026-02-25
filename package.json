@@ -1,0 +1,14 @@
+{
+  "name": "@openclaw/antigravity-plugin",
+  "version": "1.0.0",
+  "description": "OpenClaw Google Antigravity OAuth provider plugin",
+  "type": "module",
+  "devDependencies": {
+    "openclaw": "*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
