@@ -61,15 +61,9 @@ Restart the Gateway after enabling.
 
 ## Configure
 
-1. Create Google OAuth credentials at [Google Cloud Console](https://console.cloud.google.com/apis/credentials)
-2. Set the environment variables before starting the Gateway:
+No manual credential configuration is needed. The plugin ships with the original OAuth credentials from the openclaw repo (retrieved from commit `382fe80`), stored as base64-encoded values to stay in sync with the upstream source.
 
-```bash
-export ANTIGRAVITY_CLIENT_ID="your-client-id.apps.googleusercontent.com"
-export ANTIGRAVITY_CLIENT_SECRET="your-client-secret"
-```
-
-See `.env.example` for all available options.
+The OAuth flow will open a browser to authenticate with your Google account. If you're on a remote machine or WSL2, the flow falls back to a manual redirect URL copy-paste.
 
 ## Authenticate
 
